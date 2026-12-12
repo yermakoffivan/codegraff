@@ -10,6 +10,17 @@ The release workflow uses a tag's section here as its release notes (a
 hand-written `docs/releases/<tag>.md` wins if present), so keeping this file
 current is part of cutting a release.
 
+## v0.302.74.104
+
+### Subagents
+
+- Writable subagents can batch file edits and checks in order. Each batch keeps its bindings private and stops on failure.
+- Set `GRAFF_WORKER_POLICY=native-v1` for individual tool calls, `batch-v1` for the default, or `context-v1` to suggest first reads from the assigned task.
+
+### Evaluations
+
+- Add synthetic reliability tasks and matched worker policy comparisons with held-out scoring.
+
 ## v0.302.74.103
 
 ### Models

@@ -6,6 +6,10 @@
 pub const changelog_text =
     \\What's new
     \\──────────
+    \\0.302.74.104
+    \\  • Writable subagents can batch edits and checks without sharing bindings across workers.
+    \\  • Select native calls, ordered batches or first-read hints with GRAFF_WORKER_POLICY.
+    \\
     \\0.302.74.103
     \\  • Add GPT-6.3 Astra to OpenAI and the ChatGPT plan, preserve it when an account model list omits it, and make it the new sign-in default.
     \\  • Include published API prices while respecting the plan's existing context limits.
